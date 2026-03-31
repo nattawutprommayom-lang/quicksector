@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>QuickSectorDialogBase</class>
+ <widget class="QDialog" name="QuickSectorDialogBase">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>340</width><height>420</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>QuickSector</string>
+  </property>
+
+  <layout class="QVBoxLayout">
+
+   <!-- Lat/Lon -->
+   <item>
+    <layout class="QHBoxLayout">
+     <item>
+      <widget class="QLineEdit" name="input_lat">
+       <property name="placeholderText"><string>Lat</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="input_lon">
+       <property name="placeholderText"><string>Lon</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <!-- Radius -->
+   <item>
+    <widget class="QLineEdit" name="input_radius">
+     <property name="placeholderText"><string>Radius (m)</string></property>
+    </widget>
+   </item>
+
+   <!-- Mode -->
+   <item>
+    <layout class="QHBoxLayout">
+     <item><widget class="QRadioButton" name="radio_single"><property name="text"><string>Single</string></property></widget></item>
+     <item><widget class="QRadioButton" name="radio_multi"><property name="text"><string>Multi</string></property></widget></item>
+    </layout>
+   </item>
+
+   <!-- SINGLE -->
+   <item>
+    <widget class="QGroupBox" name="group_single">
+     <property name="title"><string>Single</string></property>
+     <layout class="QVBoxLayout">
+
+      <item><widget class="QLabel"><property name="text"><string>Azimuth</string></property></widget></item>
+      <item><widget class="QLineEdit" name="input_azimuth"/></item>
+
+      <item><widget class="QLabel"><property name="text"><string>Beamwidth</string></property></widget></item>
+
+      <item>
+       <layout class="QHBoxLayout">
+        <item><widget class="QPushButton" name="btn_bw_33"><property name="text"><string>33</string></property></widget></item>
+        <item><widget class="QPushButton" name="btn_bw_65"><property name="text"><string>65</string></property></widget></item>
+        <item><widget class="QPushButton" name="btn_bw_90"><property name="text"><string>90</string></property></widget></item>
+       </layout>
+      </item>
+
+      <item><widget class="QLineEdit" name="input_bw"/></item>
+
+     </layout>
+    </widget>
+   </item>
+
+   <!-- MULTI -->
+   <item>
+    <widget class="QGroupBox" name="group_multi">
+     <property name="title"><string>Multi</string></property>
+     <layout class="QVBoxLayout">
+
+      <item>
+       <layout class="QHBoxLayout">
+        <item><widget class="QComboBox" name="combo_count"/></item>
+        <item><widget class="QPushButton" name="btn_auto"><property name="text"><string>Auto</string></property></widget></item>
+       </layout>
+      </item>
+
+      <item>
+       <layout class="QVBoxLayout" name="azimuth_container"/>
+      </item>
+
+     </layout>
+    </widget>
+   </item>
+
+   <!-- ACTION -->
+   <item>
+    <layout class="QHBoxLayout">
+     <item><widget class="QPushButton" name="btn_preview"><property name="text"><string>Preview</string></property></widget></item>
+     <item><widget class="QPushButton" name="btn_add"><property name="text"><string>Add</string></property></widget></item>
+    </layout>
+   </item>
+
+   <!-- EXPORT -->
+   <item>
+    <layout class="QHBoxLayout">
+     <item><widget class="QPushButton" name="btn_copy"><property name="text"><string>Copy Excel</string></property></widget></item>
+     <item><widget class="QPushButton" name="btn_export_shp"><property name="text"><string>SHP</string></property></widget></item>
+     <item><widget class="QPushButton" name="btn_export_kml"><property name="text"><string>KML</string></property></widget></item>
+    </layout>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
